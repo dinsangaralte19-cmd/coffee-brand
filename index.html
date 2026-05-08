@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeanCraft Coffee — Premium Artisan Coffee</title>
+  <meta name="description" content="BeanCraft Coffee — Luxury single-origin beans, hand-roasted to perfection. Experience the art of exceptional coffee." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Icons via CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader" aria-hidden="true">
+    <span class="logo-text">BeanCraft</span>
+    <div class="bar-wrap"><div class="bar"></div></div>
+  </div>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ===== FLOATING PARTICLES ===== -->
+  <div class="particles" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand"><span class="icon">☕</span> BeanCraft</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#pricing">Subscribe</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#newsletter">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <a href="#products" class="btn-nav">Shop Now</a>
+        <div class="hamburger" id="hamburger" aria-label="Open menu" role="button" tabindex="0">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <span class="hero-label">Est. 2018 — Artisan Roasters</span>
+      <h1>The Art of Exceptional Coffee</h1>
+      <p>Single-origin beans, hand-roasted in small batches, delivering an experience that awakens every sense.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn-primary">Explore Collection</a>
+        <a href="#about" class="btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="line"></div>
+    </div>
+  </header>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section id="products">
+    <div class="container text-center">
+      <span class="section-label reveal">Our Collection</span>
+      <h2 class="section-title reveal">Signature Blends</h2>
+      <p class="section-subtitle reveal">Each bean tells a story — from volcanic highlands to mist-covered estates. Discover your perfect cup.</p>
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap">
+            <img class="product-img" data-src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&q=80" alt="Ethiopian Yirgacheffe" loading="lazy" />
+            <span class="product-badge">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h3>Ethiopian Yirgacheffe</h3>
+            <p class="origin">Sidamo, Ethiopia · Light Roast</p>
+            <p>Bright floral notes with hints of bergamot, blueberry, and a silky finish.</p>
+            <div class="product-footer">
+              <span class="product-price">$24.99</span>
+              <button class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap">
+            <img class="product-img" data-src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?w=600&q=80" alt="Colombian Supremo" loading="lazy" />
+            <span class="product-badge">Single Origin</span>
+          </div>
+          <div class="product-info">
+            <h3>Colombian Supremo</h3>
+            <p class="origin">Huila, Colombia · Medium Roast</p>
+            <p>Rich caramel sweetness with toasted walnut undertones and a velvety body.</p>
+            <div class="product-footer">
+              <span class="product-price">$22.99</span>
+              <button class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap">
+            <img class="product-img" data-src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?w=600&q=80" alt="Sumatra Mandheling" loading="lazy" />
+            <span class="product-badge">Dark Roast</span>
+          </div>
+          <div class="product-info">
+            <h3>Sumatra Mandheling</h3>
+            <p class="origin">Aceh, Indonesia · Dark Roast</p>
+            <p>Earthy and full-bodied with dark chocolate, cedar, and a lingering smoky finish.</p>
+            <div class="product-footer">
+              <span class="product-price">$26.99</span>
+              <button class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap">
+            <img class="product-img" data-src="https://images.unsplash.com/photo-1497636577773-f1231844b336?w=600&q=80" alt="Guatemala Antigua" loading="lazy" />
+            <span class="product-badge">Limited</span>
+          </div>
+          <div class="product-info">
+            <h3>Guatemala Antigua</h3>
+            <p class="origin">Antigua, Guatemala · Medium Roast</p>
+            <p>Balanced complexity of cocoa, spice, and a hint of citrus with a clean finish.</p>
+            <div class="product-footer">
+              <span class="product-price">$28.99</span>
+              <button class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 5 -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap">
+            <img class="product-img" data-src="https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=600&q=80" alt="Kenya AA" loading="lazy" />
+            <span class="product-badge">Award Winner</span>
+          </div>
+          <div class="product-info">
+            <h3>Kenya AA</h3>
+            <p class="origin">Nyeri, Kenya · Medium-Light Roast</p>
+            <p>Vibrant acidity with blackcurrant, grapefruit zest, and a sparkling finish.</p>
+            <div class="product-footer">
+              <span class="product-price">$29.99</span>
+              <button class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 6 -->
+        <div class="product-card reveal">
+          <div class="product-img-wrap">
+            <img class="product-img" data-src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80" alt="Brazil Santos" loading="lazy" />
+            <span class="product-badge">Classic</span>
+          </div>
+          <div class="product-info">
+            <h3>Brazil Santos</h3>
+            <p class="origin">Minas Gerais, Brazil · Medium Roast</p>
+            <p>Smooth and nutty with milk chocolate, toasted almond, and a creamy finish.</p>
+            <div class="product-footer">
+              <span class="product-price">$19.99</span>
+              <button class="btn-add">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img reveal">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="BeanCraft roasting process" />
+        </div>
+        <div class="about-text">
+          <span class="section-label reveal">Our Story</span>
+          <h2 class="section-title reveal">Crafted with Passion Since 2018</h2>
+          <p class="reveal">BeanCraft was born from a simple belief — that exceptional coffee should be an everyday luxury. Our founders traveled to the world's finest growing regions, building relationships with farmers who share our obsession with quality.</p>
+          <p class="reveal">Every batch is hand-roasted in our artisan micro-roastery, where precision meets intuition. We source only the top 3% of the global harvest, ensuring every cup delivers an experience that transcends the ordinary.</p>
+          <div class="stats-row reveal">
+            <div class="stat-item">
+              <h4 class="counter" data-target="28">0</h4>
+              <span>Countries Sourced</span>
+            </div>
+            <div class="stat-item">
+              <h4 class="counter" data-target="150">0</h4>
+              <span>Farm Partners</span>
+            </div>
+            <div class="stat-item">
+              <h4 class="counter" data-target="12">0</h4>
+              <span>Awards Won</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div class="container text-center">
+      <span class="section-label reveal">The Ritual</span>
+      <h2 class="section-title reveal">A Multi-Sensory Experience</h2>
+      <p class="section-subtitle reveal">From bean to cup, every step is a journey of craftsmanship and care.</p>
+      <div class="exp-grid">
+        <div class="exp-card reveal">
+          <div class="exp-icon">🌱</div>
+          <h3>Ethical Sourcing</h3>
+          <p>Direct partnerships with farmers across 28 countries, paying 40% above fair-trade minimums.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">🔥</div>
+          <h3>Artisan Roasting</h3>
+          <p>Small-batch profiling in our custom drum roasters, bringing out each origin's unique character.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">✨</div>
+          <h3>Perfect Delivery</h3>
+          <p>Roasted to order and shipped within 24 hours in eco-friendly, aroma-sealed packaging.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">🧪</div>
+          <h3>Lab-Grade QC</h3>
+          <p>Every lot is cupped and scored by certified Q-Graders before it reaches your door.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">♻️</div>
+          <h3>Zero-Waste Mission</h3>
+          <p>Carbon-neutral shipping and compostable packaging — because the planet deserves better.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">❤️</div>
+          <h3>Community Impact</h3>
+          <p>5% of every sale funds education and clean water projects in farming communities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing">
+    <div class="container text-center">
+      <span class="section-label reveal">Subscribe & Save</span>
+      <h2 class="section-title reveal">Coffee Subscription Plans</h2>
+      <p class="section-subtitle reveal">Never run out of your favourite roast. Cancel or pause anytime.</p>
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <h3>Explorer</h3>
+          <p>Perfect for the curious sipper</p>
+          <div class="price-amount">$19<span>/mo</span></div>
+          <ul class="price-features">
+            <li>250g bag monthly</li>
+            <li>Rotating single-origins</li>
+            <li>Tasting notes card</li>
+            <li>Free standard shipping</li>
+          </ul>
+          <a href="#" class="btn-price">Start Exploring</a>
+        </div>
+        <div class="price-card featured reveal">
+          <h3>Connoisseur</h3>
+          <p>For the true coffee lover</p>
+          <div class="price-amount">$39<span>/mo</span></div>
+          <ul class="price-features">
+            <li>2 × 250g bags monthly</li>
+            <li>Exclusive micro-lots</li>
+            <li>Brewing guide + tasting card</li>
+            <li>Free express shipping</li>
+            <li>Member-only discounts</li>
+          </ul>
+          <a href="#" class="btn-price">Join Now</a>
+        </div>
+        <div class="price-card reveal">
+          <h3>Aficionado</h3>
+          <p>The ultimate coffee experience</p>
+          <div class="price-amount">$69<span>/mo</span></div>
+          <ul class="price-features">
+            <li>3 × 250g premium bags</li>
+            <li>Rare auction-lot access</li>
+            <li>Quarterly cupping kit</li>
+            <li>Free overnight shipping</li>
+            <li>1-on-1 barista session</li>
+          </ul>
+          <a href="#" class="btn-price">Go Premium</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials">
+    <div class="container text-center">
+      <span class="section-label reveal">Reviews</span>
+      <h2 class="section-title reveal">What Our Community Says</h2>
+      <p class="section-subtitle reveal">Thousands of coffee lovers trust BeanCraft every morning.</p>
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"BeanCraft completely changed how I experience coffee. The Ethiopian Yirgacheffe is like drinking poetry — every sip reveals a new note."</blockquote>
+            <p class="testimonial-author">Sophia Laurent</p>
+            <p class="testimonial-role">Food Critic, Paris</p>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"The subscription is worth every penny. I've tried dozens of roasters and nothing comes close to BeanCraft's consistency and flavour depth."</blockquote>
+            <p class="testimonial-author">James Mitchell</p>
+            <p class="testimonial-role">Café Owner, Melbourne</p>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"From the packaging to the last drop — it's an experience. BeanCraft doesn't sell coffee, they sell moments of pure joy."</blockquote>
+            <p class="testimonial-author">Aiko Tanaka</p>
+            <p class="testimonial-role">Brand Designer, Tokyo</p>
+          </div>
+          <div class="testimonial-slide">
+            <div class="stars">★★★★★</div>
+            <blockquote>"I gifted a Connoisseur subscription to my parents and now they won't drink anything else. BeanCraft has ruined all other coffee for us!"</blockquote>
+            <p class="testimonial-author">Carlos Rivera</p>
+            <p class="testimonial-role">Software Engineer, Austin</p>
+          </div>
+        </div>
+        <div class="slider-btns">
+          <button class="slider-btn" id="prevSlide" aria-label="Previous testimonial">‹</button>
+          <button class="slider-btn" id="nextSlide" aria-label="Next testimonial">›</button>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery">
+    <div class="container text-center">
+      <span class="section-label reveal">Gallery</span>
+      <h2 class="section-title reveal">Behind the Roast</h2>
+      <p class="section-subtitle reveal">A glimpse into our world of craft, community, and coffee culture.</p>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80" alt="Coffee beans close-up" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&q=80" alt="Barista pouring latte art" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1510972527921-ce03766a1cf1?w=500&q=80" alt="Coffee farm aerial" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=500&q=80" alt="Espresso shot" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80" alt="Coffee cup on table" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=500&q=80" alt="Roasting machine" loading="lazy" /></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=80" alt="Coffee and pastry" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section id="newsletter">
+    <div class="container text-center">
+      <span class="section-label reveal">Stay Connected</span>
+      <h2 class="section-title reveal">Join the Inner Circle</h2>
+      <p class="section-subtitle reveal">Get early access to limited roasts, brewing tips, and 10% off your first order.</p>
+      <form class="newsletter-form reveal" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" aria-label="Email address" required />
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-name">☕ BeanCraft Coffee</div>
+          <p>Premium artisan coffee, roasted with passion and delivered to your door. Elevating your everyday ritual since 2018.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#products">All Coffee</a></li>
+            <li><a href="#pricing">Subscriptions</a></li>
+            <li><a href="#">Gift Cards</a></li>
+            <li><a href="#">Brewing Gear</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+          <p style="margin-top:16px;font-size:0.85rem;">
+            <i class="fas fa-envelope" style="color:var(--caramel);margin-right:6px;"></i>hello@beancraft.co
+          </p>
+          <p style="font-size:0.85rem;">
+            <i class="fas fa-phone" style="color:var(--caramel);margin-right:6px;"></i>+1 (800) 555-BEAN
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 BeanCraft Coffee Co. All rights reserved.</span>
+        <span>Privacy Policy · Terms of Service</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
